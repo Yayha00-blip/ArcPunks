@@ -6,13 +6,29 @@
   <title>Mint — ArcPunks</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <header class="nav">
-    <a href="index.html" class="nav-logo">ArcPunks</a>
+  <div class="smoke-layer" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="wisps" id="wisps" aria-hidden="true"></div>
+  <div class="ghost ghost-1" id="ghost1" aria-hidden="true"></div>
+  <div class="ghost ghost-2" id="ghost2" aria-hidden="true"></div>
+  <div class="sparks" id="sparks" aria-hidden="true"></div>
+
+  <header>
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+          <rect x="8" y="6" width="16" height="14" fill="#f2c9a0"/>
+          <rect x="6" y="4" width="20" height="4" fill="#3ec9f2"/>
+          <rect x="10" y="12" width="4" height="4" fill="#1c1c1c"/>
+          <rect x="18" y="12" width="4" height="4" fill="#1c1c1c"/>
+        </svg>
+      </span>
+      ArcPunks
+    </a>
     <nav class="nav-links" id="navLinks">
       <a href="mint.html">Mint</a>
       <a href="marketplace.html">Marketplace</a>
@@ -24,8 +40,8 @@
   </header>
 
   <main class="mint-page">
-    <p class="eyebrow">{ ARCPUNKS // CONTRACT NOT DEPLOYED YET }</p>
-    <h1 class="headline mint-headline"><span class="highlight highlight-cyan">MINT</span> — COMING SOON</h1>
+    <div class="eyebrow" style="justify-content:center;"><span class="dot"></span> Contract Not Deployed Yet</div>
+    <h1 class="headline mint-headline">Mint — <span class="accent">Coming Soon</span></h1>
     <p class="subcopy mint-subcopy">
       The ArcPunks smart contract hasn't been deployed yet. Connect your wallet now to get ready,
       and drop your email below to be notified the second minting goes live.
@@ -33,9 +49,7 @@
 
     <div class="mint-card">
       <div class="progress-wrap">
-        <div class="progress-bar">
-          <div class="progress-fill" id="progressFill"></div>
-        </div>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
         <span class="progress-label">0 / 10,000 — mint not live yet</span>
       </div>
 
@@ -53,6 +67,7 @@
     <a href="https://x.com/Arc_Punks" target="_blank" rel="noopener noreferrer" class="footer-social">Follow on X</a>
   </footer>
 
+  <script src="js/effects.js"></script>
   <script src="js/wallet.js"></script>
   <script src="js/mint.js"></script>
   <script src="js/nav.js"></script>
